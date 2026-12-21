@@ -29,8 +29,9 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
              aes(x = puntaje_fairwork_10, y = etiqueta), inherit.aes = FALSE,
              color = "#007C91", size = 3.2) +
   geom_point(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
-             aes(x = puntaje_fairwork_10, y = etiqueta), inherit.aes = FALSE,
-             shape = 21, fill = "white", color = "#005A6A", stroke = 0.8, size = 4.2) +
+             aes(x = puntaje_fairwork_10, y = etiqueta,
+                 shape = "Círculo hueco = cruce Rappi AR/CO"), inherit.aes = FALSE,
+             fill = "white", color = "#005A6A", stroke = 0.8, size = 4.2) +
   geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
             aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
             hjust = 0.5, size = 2.5) +
@@ -41,10 +42,16 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
             aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
             hjust = 0.5,
             size = 3.1) +
-  scale_fill_manual(values = c("Otras plataformas" = "#B8C2CC", "Rappi (único cruce directo)" = "#007C91")) +
+  scale_fill_manual(values = c("Otras plataformas" = "#B8C2CC", "Rappi (único cruce directo)" = "#007C91"),
+                    labels = c("Otras plataformas", "Rappi")) +
+  scale_shape_manual(name = NULL, values = c("Círculo hueco = cruce Rappi AR/CO" = 21)) +
   scale_x_continuous(limits = c(0, 10.8), breaks = 0:10) +
   labs(title = "Fairwork 2025", subtitle = " ", x = "Puntaje (0 a 10)", y = NULL, fill = NULL) +
-  theme_minimal(base_size = 10) + theme(legend.position = "top")
+  theme_minimal(base_size = 10) +
+  theme(legend.position = "top",
+        axis.text.y = element_text(color = ifelse(
+          levels(panel_a$etiqueta) %in% c("Argentina / Rappi", "Colombia / Rappi"),
+          "#007C91", "#4D5966")))
 
 # Panel B: porcentajes del anclaje GEIH/DISORLAB. NA se excluyen, nunca se reemplazan por cero.
 indicadores <- c("ingresos_bajo_minimo_pct", "costos_op_pct_bruto", "cobertura_arl_pct", "pobreza_monetaria_pct")
