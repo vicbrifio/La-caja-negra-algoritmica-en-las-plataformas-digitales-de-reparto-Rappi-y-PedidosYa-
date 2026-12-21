@@ -1,0 +1,9 @@
+pais,plataforma,sector,fuente,anio_referencia,tipo_fuente,puntaje_fairwork_10,ingresos_bajo_minimo_pct,costos_op_pct_bruto,cobertura_arl_pct,pobreza_monetaria_pct,alcance_proxy
+Colombia,Hogarú,Doméstico,Fairwork Colombia 2025,2025,rating_auditoria,8.0,,,,,no_probabilistico
+Colombia,Cabify,Movilidad,Fairwork Colombia 2025,2025,rating_auditoria,5.0,,,,,no_probabilistico
+Colombia,InDriver,Movilidad,Fairwork Colombia 2025,2025,rating_auditoria,0.0,,,,,no_probabilistico
+Colombia,Rappi,Reparto,Fairwork Colombia 2025,2025,rating_auditoria,0.0,,,,,no_probabilistico
+Colombia,Uber,Movilidad,Fairwork Colombia 2025,2025,rating_auditoria,0.0,,,,,no_probabilistico
+Colombia,Reparto_cuenta_propia,Reparto,DISORLAB 2026 (GEIH),2025-2026,policy_brief_proxy,,71.0,41.0,5.6,23.4,ciuo_ciiu_sin_modulo_app
+Argentina,Rappi,Reparto,Fairwork Argentina 2025,2025,rating_auditoria,1.0,,30.0,,,no_probabilistico
+Argentina,PedidosYa,Reparto,Fairwork Argentina 2025,2025,rating_auditoria,0.0,,,,,no_probabilistico

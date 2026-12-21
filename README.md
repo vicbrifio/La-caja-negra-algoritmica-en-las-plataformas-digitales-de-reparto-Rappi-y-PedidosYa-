@@ -3,14 +3,17 @@
 Repositorio reproducible del trabajo grupal del seminario **Ciencia de Datos aplicada a las Ciencias Sociales y a las Políticas Públicas** (FLACSO Argentina — CEIA, 2026; Docente: Dr. Felipe Ruiz Bruzzone).
 
 ## Alcance y separación rigurosa de fuentes
-- **Dato reportado / secundario:** puntuaciones y evidencia de *Fairwork Argentina y Colombia (2025)* e indicadores reportados por *DISORLAB (2026)* a partir de la GEIH 2025–2026 (DANE).
+
+- **Dato reportado / secundario:** puntuaciones y evidencia de *Fairwork Argentina y Colombia (2025)* e indicadores reportados por *DISORLAB (2026)* a partir de la GEIH 2025–2026 (DANE). Los puntajes Fairwork y los indicadores proxy se presentan por separado porque no son medidas equivalentes.
 - **Estructura relacional construida por el equipo:** `data/grafo_nodos.csv` y `data/grafo_aristas.csv` modelan relaciones de auditoría y marcos jurídico-regulatorios; **no** constituyen *logs* internos ni prueba causal.
-- **Simulación (si aplica):** cualquier escenario ilustrativo de reglas algorítmicas debe ir en un archivo separado (`data/simulacion_reglas_algoritmicas.csv`) y nunca mezclarse con datos empíricos.
+- **Simulación (si aplica):** cualquier escenario ilustrativo de reglas algorítmicas debe ir en un archivo separado (`data/simulacion_reglas_algoritmicas.csv`) y nunca mezclarse con datos empíricos. Este repositorio no incluye una simulación.
 
 ## Estructura del repositorio
+
 ```text
 proyecto-csc-plataformas/
 ├── README.md
+├── .gitignore
 ├── data/
 │   ├── impacto_desigual_plataformas.csv
 │   ├── grafo_nodos.csv
@@ -18,8 +21,38 @@ proyecto-csc-plataformas/
 ├── scripts/
 │   ├── 01_graficos_impacto_desigual.R
 │   └── 02_grafo_sociotecnico.R
+├── notebooks/
+│   └── verificacion_colab.ipynb
 ├── outputs/
 │   ├── fig1_brechas_impacto_desigual.png
 │   └── fig2_grafo_algoritmico_juridico.png
 └── informe/
     └── informe_flacso_7pag.pdf
+```
+
+## Ejecución reproducible
+
+Instala las dependencias una vez desde R o RStudio:
+
+```r
+install.packages(c("readr", "dplyr", "tidyr", "ggplot2", "scales", "tidygraph", "ggraph", "igraph", "cowplot"))
+```
+
+Desde la raíz del repositorio, ejecuta:
+
+```sh
+Rscript scripts/01_graficos_impacto_desigual.R
+Rscript scripts/02_grafo_sociotecnico.R
+```
+
+Se generan `outputs/fig1_brechas_impacto_desigual.png` y `outputs/fig2_grafo_algoritmico_juridico.png`. Inspecciona ambos PNG antes de incorporarlos al informe. En Posit Cloud, abre el proyecto y ejecuta los mismos scripts desde su raíz.
+
+La plantilla [`notebooks/verificacion_colab.ipynb`](notebooks/verificacion_colab.ipynb) comprueba la presencia de CSV y PNG, resume filas/columnas y muestra metadatos de trazabilidad. En Colab, sube o monta el repositorio y ajusta `ROOT` en la primera celda si hace falta. Enlace de Colab (reemplazar cuando el notebook esté publicado): `https://colab.research.google.com/drive/REEMPLAZAR_ID_DEL_NOTEBOOK`.
+
+## Limitaciones metodológicas
+
+No se imputan valores faltantes ni se inventan cifras de GEIH/DISORLAB o Fairwork. La figura de puntajes solo usa valores observados; el panel de porcentajes se incluye únicamente cuando hay datos disponibles, conserva los NA y advierte que fuentes y alcances difieren. La fila DISORLAB es un proxy no probabilístico basado en ocupaciones sin módulo de apps, por lo que no permite generalizar a toda la población de trabajadores de plataformas.
+
+El grafo es una estructura heurística construida por el equipo con fuentes y niveles de evidencia documentados. El script valida IDs duplicados, espacios ocultos y referencias huérfanas antes de graficar. El atributo `conjunto_bipartito` (U/V) se conserva para análisis opcional; el dibujo organiza visualmente los nodos por capa. La visualización no representa logs internos ni demuestra causalidad.
+
+El informe final de siete páginas se ubicará en `informe/informe_flacso_7pag.pdf`. Se incorpora después de revisar las figuras y el contenido académico.
