@@ -1,0 +1,12 @@
+# Contraste entre relato corporativo y evidencia independiente
+
+La comunicación corporativa de prensa se presenta como relato público; no constituye auditoría interna ni medición independiente. Las fuentes y universos resumidos aquí no son estadísticamente equivalentes.
+
+| dimension | relato_corporativo_fuente | relato_corporativo_dato | estatus_relato | evidencia_independiente_fuente | evidencia_independiente_dato | comparabilidad_estadistica | lectura_sociotecnica |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| tiempo_y_descanso | Forbes_2025_PedidosYa | 70% conecta ~3h/dia promedio valorando autonomia y flexibilidad | comunicacion_corporativa_prensa | OIT_2026_Argentina | >20h semanales mayoria; 55.4% reparto y 41.9% transporte sin vacaciones | baja_no_equivalente | Flexibilidad horaria condicionada por dependencia economica e incentivos de demanda |
+| ingresos_y_costos | Forbes_2025_PedidosYa | Ecosistema >45k comercios, >100k repartidores, >150 ciudades y credito comercial | comunicacion_corporativa_prensa | OIT_2026_y_DISORLAB_GEIH | Bajo CBT (reparto 85.5% bruto semanal / 93.8% neto mensual; transporte 69.4% / 82.7%); 30% costos operativos AMBA aparte | baja_no_equivalente | El relato corporativo omite costos operativos netos y depreciacion transferida |
+| identidad_y_auditoria | Forbes_2025_PedidosYa | Narrativa de ecosistema multiservicio, autonomia y una app por usuario | comunicacion_corporativa_prensa | OIT_2026_y_Fairwork_2025 | 87.3% se reconoce trabajador/a; puntajes Fairwork bajos o 0 (falta de evidencia acreditada) | baja_no_equivalente | Desalineacion entre clasificacion discursiva empresarial y autopercepcion laboral |
+| soporte_y_algoritmo | Forbes_2025_PedidosYa | Meta de entrega 24 min y modelos predictivos de tiempos de preparacion | comunicacion_corporativa_prensa | OIT_2026_Argentina | Robos 60.3%; accidentes 56.5%; transito 45.3%; reclamos por bloqueos y falta de soporte humano | baja_no_equivalente | Optimizacion de tiempos sin garantia de due process, revision humana ni accountability |
+| organizacion_y_regulacion | Forbes_2025_PedidosYa | Programas de formacion, herramientas tecnologicas y finalizacion de secundarios | comunicacion_corporativa_prensa | OIT_2026_Argentina | 57.0% acuerda organizacion representativa (35.6% sindicato); 65.9% ley sin perder flexibilidad; 50.6% Estado fija reglas | baja_no_equivalente | Demanda mayoritaria de coberturas, tarifas/costos y apelacion antes que un formato gremial unico |
+
