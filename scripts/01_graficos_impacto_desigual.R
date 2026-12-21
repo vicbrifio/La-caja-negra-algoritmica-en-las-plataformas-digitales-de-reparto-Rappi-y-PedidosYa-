@@ -31,12 +31,16 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
   geom_point(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
              aes(x = puntaje_fairwork_10, y = etiqueta), inherit.aes = FALSE,
              shape = 21, fill = "white", color = "#005A6A", stroke = 0.8, size = 4.2) +
-  geom_text(data = filter(panel_a, puntaje_fairwork_10 > 0),
-            aes(x = puntaje_fairwork_10 + 0.4, label = puntaje_fairwork_10),
-            hjust = 0, size = 3.1) +
-  geom_text(data = filter(panel_a, puntaje_fairwork_10 == 0),
+  geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
             aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
-            hjust = 0.5, size = 2.4) +
+            hjust = 0.5, size = 2.5) +
+  geom_text(data = filter(panel_a, comparacion == "Otras plataformas", puntaje_fairwork_10 > 0),
+            aes(x = puntaje_fairwork_10 + 0.15, label = puntaje_fairwork_10),
+            hjust = 0, size = 3.1) +
+  geom_text(data = filter(panel_a, comparacion == "Otras plataformas", puntaje_fairwork_10 == 0),
+            aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
+            hjust = 0.5,
+            size = 3.1) +
   scale_fill_manual(values = c("Otras plataformas" = "#B8C2CC", "Rappi (único cruce directo)" = "#007C91")) +
   scale_x_continuous(limits = c(0, 10.8), breaks = 0:10) +
   labs(title = "Fairwork 2025", subtitle = " ", x = "Puntaje (0 a 10)", y = NULL, fill = NULL) +
