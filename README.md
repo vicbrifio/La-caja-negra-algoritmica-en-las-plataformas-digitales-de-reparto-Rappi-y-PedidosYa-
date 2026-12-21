@@ -4,9 +4,10 @@ Repositorio reproducible del trabajo grupal del seminario **Ciencia de Datos apl
 
 ## Alcance y separación rigurosa de fuentes
 
-- **Dato reportado / secundario:** puntuaciones y evidencia de *Fairwork Argentina y Colombia (2025)* e indicadores reportados por *DISORLAB (2026)* a partir de la GEIH 2025–2026 (DANE). Los puntajes Fairwork y los indicadores proxy se presentan por separado porque no son medidas equivalentes.
-- **Estructura relacional construida por el equipo:** `data/grafo_nodos.csv` y `data/grafo_aristas.csv` modelan relaciones de auditoría y marcos jurídico-regulatorios; **no** constituyen *logs* internos ni prueba causal.
-- **Simulación (si aplica):** cualquier escenario ilustrativo de reglas algorítmicas debe ir en un archivo separado (`data/simulacion_reglas_algoritmicas.csv`) y nunca mezclarse con datos empíricos. Este repositorio no incluye una simulación.
+- **Dato reportado / secundario:** `data/impacto_desigual_plataformas.csv` conserva puntuaciones y evidencia de *Fairwork Argentina y Colombia (2025)* e indicadores reportados por *DISORLAB (2026)* a partir de la GEIH 2025–2026 (DANE). Los puntajes Fairwork y los porcentajes proxy se muestran por separado; sus fuentes y alcances no son equivalentes. No se agregaron datos de Fundar ni de Cutro Dumas a este CSV.
+- **Grafo construido por el equipo:** `data/grafo_nodos.csv` (14 nodos) y `data/grafo_aristas.csv` (15 aristas) codifican relaciones, mecanismos, impactos y dimensiones jurídicas/públicas. Incluyen trazabilidad de fuente y nivel de evidencia; **no** son *logs* internos ni prueba causal.
+- **Evidencia cualitativa/documental:** las referencias de Fundar/Etchemendy y Cutro Dumas aparecen únicamente como respaldo de relaciones del grafo, con niveles `evidencia_documental` y `evidencia_cualitativa_comparada`. No se transforman en observaciones cuantitativas del CSV de impacto.
+- **Simulación (si aplica):** cualquier escenario ilustrativo de reglas algorítmicas debe ir en un archivo separado (`data/simulacion_reglas_algoritmicas.csv`) y nunca mezclarse con datos reportados. Este repositorio no incluye una simulación.
 
 ## Estructura del repositorio
 
@@ -38,7 +39,7 @@ Instala las dependencias una vez en la consola de R o RStudio:
 install.packages(c("readr", "dplyr", "tidyr", "ggplot2", "tidygraph", "ggraph", "igraph", "cowplot"))
 ```
 
-Desde la raíz del repositorio, ejecuta estos comandos en una Terminal (por ejemplo, Terminal de RStudio/Posit Cloud, PowerShell o la terminal del sistema):
+Desde la raíz del repositorio, ejecuta los scripts en este orden, en una Terminal (por ejemplo, Terminal de RStudio/Posit Cloud, PowerShell o la terminal del sistema):
 
 ```sh
 Rscript scripts/01_graficos_impacto_desigual.R
@@ -60,6 +61,6 @@ La plantilla [`notebooks/verificacion_colab.ipynb`](notebooks/verificacion_colab
 
 No se imputan valores faltantes ni se inventan cifras de GEIH/DISORLAB o Fairwork. La figura de puntajes solo usa valores observados; el panel de porcentajes se incluye únicamente cuando hay datos disponibles, conserva los NA y advierte que fuentes y alcances difieren. La fila DISORLAB es un proxy no probabilístico basado en ocupaciones sin módulo de apps, por lo que no permite generalizar a toda la población de trabajadores de plataformas.
 
-El grafo es una estructura heurística construida por el equipo con fuentes y niveles de evidencia documentados. El script valida IDs duplicados, espacios ocultos y referencias huérfanas antes de graficar. El atributo `conjunto_bipartito` (U/V) se conserva para análisis opcional; el dibujo organiza visualmente los nodos por capa. La visualización no representa logs internos ni demuestra causalidad.
+El grafo es una estructura heurística construida por el equipo con fuentes y niveles de evidencia documentados. El script valida columnas, IDs duplicados, espacios ocultos y que cada `from`/`to` exista en `id` antes de graficar. Admite los tipos `insumo_datos` y `practica_estructural`, y los niveles `evidencia_documental` y `evidencia_cualitativa_comparada`. El atributo `conjunto_bipartito` (U/V) se conserva para análisis opcional; el dibujo organiza los 14 nodos por capa y separa las etiquetas automáticamente. La visualización no representa logs internos ni demuestra causalidad.
 
 El informe final de siete páginas se ubicará en `informe/informe_flacso_7pag.pdf`. Se incorpora después de revisar las figuras y el contenido académico.

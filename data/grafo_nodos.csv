@@ -4,9 +4,12 @@ n2,Repartidores (AMBA / COL),actor,1,U
 n3,Geolocalización y vehículo,variable_operativa,2,U
 n4,Tasa de aceptación y niveles,mecanismo_algoritmico,2,U
 n5,Bloqueos automáticos,mecanismo_algoritmico,2,U
+n12,Inventario 173 datos declarados,insumo_datos,2,U
 n6,Transferencia de costos op.,efecto_impacto_desigual,3,V
 n7,Ingresos netos bajo umbral,efecto_impacto_desigual,3,V
 n8,Desprotección y rotación,efecto_impacto_desigual,3,V
+n13,Mercado informal de cuentas,practica_estructural,3,V
 n9,Subordinación / primacía realidad,dimension_juridica_etica,4,V
 n10,Protección de datos (Ley 25.326),dimension_juridica_etica,4,V
 n11,Ley 2466 / registro y revisión,instrumento_politica_publica,4,V
+n14,Revisión humana / desagravio,instrumento_politica_publica,4,V

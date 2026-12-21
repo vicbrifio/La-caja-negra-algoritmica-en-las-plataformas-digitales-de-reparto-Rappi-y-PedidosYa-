@@ -6,6 +6,7 @@ impacto <- readr::read_csv("data/impacto_desigual_plataformas.csv", show_col_typ
 required <- c("pais", "plataforma", "sector", "fuente", "anio_referencia", "tipo_fuente", "puntaje_fairwork_10", "ingresos_bajo_minimo_pct", "costos_op_pct_bruto", "cobertura_arl_pct", "pobreza_monetaria_pct", "alcance_proxy")
 missing_cols <- setdiff(required, names(impacto))
 if (length(missing_cols)) stop("Faltan columnas requeridas: ", paste(missing_cols, collapse = ", "))
+# Se excluyen NA de la figura; los ceros observados permanecen como puntaje 0.
 puntajes <- impacto %>% filter(!is.na(puntaje_fairwork_10)) %>% mutate(etiqueta = reorder(paste(plataforma, pais, sep = " / "), puntaje_fairwork_10))
 if (!nrow(puntajes)) stop("No hay puntajes Fairwork observados.")
 p1 <- ggplot(puntajes, aes(puntaje_fairwork_10, etiqueta, fill = pais)) + geom_col(show.legend = FALSE) +
