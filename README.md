@@ -53,6 +53,4 @@ La plantilla [`notebooks/verificacion_colab.ipynb`](notebooks/verificacion_colab
 
 No se imputan valores faltantes ni se inventan cifras de GEIH/DISORLAB o Fairwork. La figura de puntajes solo usa valores observados; el panel de porcentajes se incluye únicamente cuando hay datos disponibles, conserva los NA y advierte que fuentes y alcances difieren. La fila DISORLAB es un proxy no probabilístico basado en ocupaciones sin módulo de apps, por lo que no permite generalizar a toda la población de trabajadores de plataformas.
 
-El grafo es una estructura heurística construida por el equipo con fuentes y niveles de evidencia documentados. El script valida IDs duplicados, espacios ocultos y referencias huérfanas antes de graficar. El atributo `conjunto_bipartito` (U/V) se conserva para análisis opcional; el dibujo organiza visualmente los nodos por capa. La visualización no representa logs internos ni demuestra causalidad.
-
-El informe final de siete páginas se ubicará en `informe/informe_flacso_7pag.pdf`. Se incorpora después de revisar las figuras y el contenido académico.
+El grafo es una estructura heurística construida con fuentes y niveles de evidencia documentados. El script valida IDs duplicados, espacios ocultos y referencias huérfanas antes de graficar. El atributo `conjunto_bipartito` (U/V) se conserva para análisis opcional; el dibujo organiza visualmente los nodos por capa. La visualización no representa logs internos ni demuestra causalidad.
