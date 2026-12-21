@@ -18,7 +18,7 @@ pos <- data.frame(x = ave(nodos$capa, nodos$capa, FUN = seq_along), y = -nodos$c
 fig <- ggraph(red, layout = "manual", x = pos$x, y = pos$y) +
   geom_edge_link(aes(linetype = nivel_evidencia), colour = "grey55", arrow = grid::arrow(length = grid::unit(2.2, "mm")), end_cap = circle(4, "mm"), linewidth = 0.55, alpha = 0.8) +
   geom_node_point(aes(color = tipo), size = 5) + geom_node_text(aes(label = etiqueta), repel = TRUE, size = 3, max.overlaps = Inf, box.padding = 0.45, point.padding = 0.35, segment.color = "grey65", segment.alpha = 0.6) +
-  scale_linetype_discrete(name = "Nivel de evidencia") +
-  labs(title = "Grafo sociotécnico y jurídico", color = "Tipo de nodo", linetype = "Nivel de evidencia", caption = "Estructura heurística construida con fuentes citadas; no son logs internos ni prueba causal.") +
+  ggraph::scale_edge_linetype_discrete(name = "Nivel de evidencia") +
+  labs(title = "Grafo sociotécnico y jurídico", color = "Tipo de nodo", caption = "Estructura heurística construida con fuentes citadas; no son logs internos ni prueba causal.") +
   theme_graph(base_size = 10, base_family = "sans") + theme(legend.position = "bottom", legend.box = "vertical", plot.caption = element_text(size = 9))
 ggsave("outputs/fig2_grafo_algoritmico_juridico.png", fig, width = 12, height = 9, dpi = 300)
