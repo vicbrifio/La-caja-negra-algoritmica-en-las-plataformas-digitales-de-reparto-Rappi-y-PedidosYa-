@@ -31,8 +31,12 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
   geom_point(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
              aes(x = puntaje_fairwork_10, y = etiqueta), inherit.aes = FALSE,
              shape = 21, fill = "white", color = "#005A6A", stroke = 0.8, size = 4.2) +
-  geom_text(aes(x = puntaje_fairwork_10 + 0.4, label = puntaje_fairwork_10),
+  geom_text(data = filter(panel_a, puntaje_fairwork_10 > 0),
+            aes(x = puntaje_fairwork_10 + 0.4, label = puntaje_fairwork_10),
             hjust = 0, size = 3.1) +
+  geom_text(data = filter(panel_a, puntaje_fairwork_10 == 0),
+            aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
+            hjust = 0.5, size = 2.4) +
   scale_fill_manual(values = c("Otras plataformas" = "#B8C2CC", "Rappi (único cruce directo)" = "#007C91")) +
   scale_x_continuous(limits = c(0, 10.8), breaks = 0:10) +
   labs(title = "Fairwork 2025", subtitle = " ", x = "Puntaje (0 a 10)", y = NULL, fill = NULL) +
@@ -57,9 +61,9 @@ if (nrow(panel_b)) {
     geom_segment(aes(x = 0, xend = porcentaje, y = indicador, yend = indicador),
                  linewidth = 1.1, color = "#D97706") +
     geom_point(size = 3.4, color = "#D97706") +
-    geom_text(aes(x = porcentaje + 3, label = paste0(porcentaje, "%")), hjust = 0, size = 3.2, color = "#8A4B08") +
+    geom_text(aes(x = porcentaje + 4.5, label = paste0(porcentaje, "%")), hjust = 0, size = 3.2, color = "#8A4B08") +
     scale_x_continuous(limits = c(0, 100), breaks = c(0, 25, 50, 75, 100)) +
-    labs(title = "DISORLAB / GEIH · Colombia", subtitle = "Período informado: 2025–2026",
+    labs(title = "DISORLAB / GEIH · Colombia · 2025–2026",
          x = "Porcentaje reportado", y = NULL) +
     theme_minimal(base_size = 10) +
     theme(panel.grid.minor = element_blank())
