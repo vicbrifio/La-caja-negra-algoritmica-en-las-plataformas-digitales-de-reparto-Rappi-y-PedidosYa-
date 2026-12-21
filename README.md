@@ -32,17 +32,24 @@ proyecto-csc-plataformas/
 
 ## Ejecución reproducible
 
-Instala las dependencias una vez desde R o RStudio:
+Instala las dependencias una vez en la consola de R o RStudio:
 
 ```r
-install.packages(c("readr", "dplyr", "tidyr", "ggplot2", "scales", "tidygraph", "ggraph", "igraph", "cowplot"))
+install.packages(c("readr", "dplyr", "tidyr", "ggplot2", "tidygraph", "ggraph", "igraph", "cowplot"))
 ```
 
-Desde la raíz del repositorio, ejecuta:
+Desde la raíz del repositorio, ejecuta estos comandos en una Terminal (por ejemplo, Terminal de RStudio/Posit Cloud, PowerShell o la terminal del sistema):
 
 ```sh
 Rscript scripts/01_graficos_impacto_desigual.R
 Rscript scripts/02_grafo_sociotecnico.R
+```
+
+También puedes correrlos desde la consola `>` de R/RStudio con:
+
+```r
+source("scripts/01_graficos_impacto_desigual.R")
+source("scripts/02_grafo_sociotecnico.R")
 ```
 
 Se generan `outputs/fig1_brechas_impacto_desigual.png` y `outputs/fig2_grafo_algoritmico_juridico.png`. Inspecciona ambos PNG antes de incorporarlos al informe. En Posit Cloud, abre el proyecto y ejecuta los mismos scripts desde su raíz.
