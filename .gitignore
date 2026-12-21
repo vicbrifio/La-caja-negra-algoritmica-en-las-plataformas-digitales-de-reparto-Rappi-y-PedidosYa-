@@ -6,6 +6,7 @@
 .Renviron
 renv/library/
 renv/staging/
+.Rlib/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
