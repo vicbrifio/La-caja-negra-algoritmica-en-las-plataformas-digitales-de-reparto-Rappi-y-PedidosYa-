@@ -31,12 +31,15 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
   geom_point(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
              aes(x = puntaje_fairwork_10, y = etiqueta,
                  shape = "Círculo hueco = cruce Rappi AR/CO"), inherit.aes = FALSE,
-             fill = "white", color = "#005A6A", stroke = 0.8, size = 4.2) +
-  geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)"),
+             fill = "white", color = "#005A6A", stroke = 0.8, size = 4.5) +
+  geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)", puntaje_fairwork_10 == 0),
             aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
-            hjust = 0.5, size = 2.5) +
+            hjust = 0.5, size = 2.3) +
+  geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)", puntaje_fairwork_10 > 0),
+            aes(x = puntaje_fairwork_10 + 0.25, label = puntaje_fairwork_10),
+            hjust = 0, size = 3.1) +
   geom_text(data = filter(panel_a, comparacion == "Otras plataformas", puntaje_fairwork_10 > 0),
-            aes(x = puntaje_fairwork_10 + 0.15, label = puntaje_fairwork_10),
+            aes(x = puntaje_fairwork_10 + 0.25, label = puntaje_fairwork_10),
             hjust = 0, size = 3.1) +
   geom_text(data = filter(panel_a, comparacion == "Otras plataformas", puntaje_fairwork_10 == 0),
             aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
