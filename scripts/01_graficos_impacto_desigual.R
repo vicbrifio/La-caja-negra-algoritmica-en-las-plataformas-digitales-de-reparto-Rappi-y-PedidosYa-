@@ -34,7 +34,7 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
              fill = "white", color = "#005A6A", stroke = 0.8, size = 4.5) +
   geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)", puntaje_fairwork_10 == 0),
             aes(x = puntaje_fairwork_10, label = puntaje_fairwork_10),
-            hjust = 0.5, size = 2.3) +
+            hjust = 0.5, size = 3.1) +
   geom_text(data = filter(panel_a, comparacion == "Rappi (único cruce directo)", puntaje_fairwork_10 > 0),
             aes(x = puntaje_fairwork_10 + 0.25, label = puntaje_fairwork_10),
             hjust = 0, size = 3.1) +
