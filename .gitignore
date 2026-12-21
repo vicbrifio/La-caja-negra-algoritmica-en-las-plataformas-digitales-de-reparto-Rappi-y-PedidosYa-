@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+.Renviron
+renv/library/
+renv/staging/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

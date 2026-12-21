@@ -1,0 +1,11 @@
+from,to,relacion,nivel_evidencia,fuente_respaldo
+n1,n4,captura,inferencia_auditoria,Fairwork 2025 / Rudin 2019
+n1,n5,captura,inferencia_auditoria,Fairwork 2025
+n2,n3,condiciona,evidencia_empirica,Fairwork 2025 / DISORLAB 2026
+n3,n6,genera_impacto_desigual,evidencia_empirica,DISORLAB 2026 / Fairwork 2025
+n4,n7,genera_impacto_desigual,inferencia_auditoria,Fairwork 2025
+n5,n8,genera_impacto_desigual,evidencia_empirica,Fairwork 2025
+n4,n9,tensiona_derecho,marco_normativo,Etchemendy et al. 2022
+n3,n10,tensiona_derecho,marco_normativo,Fairwork Argentina 2025
+n5,n11,responde_con_regulacion,marco_normativo,Ley 2466 de 2025 / OIT
+n7,n11,responde_con_regulacion,marco_normativo,DISORLAB 2026
