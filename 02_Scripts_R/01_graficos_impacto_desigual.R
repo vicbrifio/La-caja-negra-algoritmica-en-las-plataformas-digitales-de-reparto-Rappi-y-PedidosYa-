@@ -53,6 +53,7 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
   labs(title = "Fairwork 2025", subtitle = " ", x = "Puntaje (0 a 10)", y = NULL, fill = NULL) +
   theme_minimal(base_size = 10) +
   theme(legend.position = "top",
+        plot.margin = margin(t = 14, r = 8, b = 6, l = 8),
         axis.text.y = element_text(color = ifelse(
           levels(panel_a$etiqueta) %in% c("Argentina / Rappi", "Colombia / Rappi"),
           "#007C91", "#4D5966")))
@@ -81,15 +82,24 @@ if (nrow(panel_b)) {
     labs(title = "DISORLAB / GEIH · Colombia · 2025–2026",
          x = "Porcentaje reportado", y = NULL) +
     theme_minimal(base_size = 10) +
-    theme(panel.grid.minor = element_blank())
+    theme(panel.grid.minor = element_blank(),
+          plot.margin = margin(t = 14, r = 8, b = 6, l = 8))
   paneles <- cowplot::plot_grid(p1, p2, nrow = 1, rel_widths = c(1.15, 1))
+  nota <- paste(
+    "Nota. Fairwork: 0 indica que no se acreditó evidencia suficiente para asignar puntos; no prueba incumplimiento.",
+    "El 30% de costos de Rappi Argentina (AMBA) es un dato separado. Los indicadores GEIH corresponden a universos distintos.",
+    sep = "\n"
+  )
   figura <- cowplot::ggdraw() +
-    cowplot::draw_plot(paneles, x = 0, y = 0.08, width = 1, height = 0.92) +
-    cowplot::draw_label("Fairwork 0 = no se pudo acreditar evidencia suficiente para asignar puntos; no prueba incumplimiento. El 30% de costos de Rappi Argentina (AMBA) es un dato separado, no un puntaje. Los indicadores GEIH corresponden a universos distintos.",
-                        x = 0.5, y = 0.025, hjust = 0.5, size = 7.8)
+    cowplot::draw_plot(paneles, x = 0, y = 0.15, width = 1, height = 0.82) +
+    cowplot::draw_grob(grid::rectGrob(gp = grid::gpar(fill = "#F1F5F7", col = NA)),
+                       x = 0.015, y = 0.015, width = 0.97, height = 0.12) +
+    cowplot::draw_label(nota, x = 0.03, y = 0.075, hjust = 0, vjust = 0.5,
+                        size = 9, lineheight = 1.15, color = "#344550") +
+    theme(plot.background = element_rect(fill = "white", color = NA))
 } else {
   figura <- p1
   warning("No hay porcentajes observados en el panel B; se exporta solo el panel Fairwork.")
 }
 
-ggsave("outputs/fig1_brechas_impacto_desigual.png", figura, width = 12, height = 6.2, dpi = 300)
+ggsave("outputs/fig1_brechas_impacto_desigual.png", figura, width = 12, height = 6.2, dpi = 300, bg = "white")
