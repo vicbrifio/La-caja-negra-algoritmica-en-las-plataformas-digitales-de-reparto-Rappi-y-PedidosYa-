@@ -6,7 +6,7 @@ Docente Dr. Felipe Ruíz Bruzzone.
 
 Alumna: Victoria Brites Fioroni
 
-Diciembre2026
+Diciembre 2026
 
 ## Presentación
 
