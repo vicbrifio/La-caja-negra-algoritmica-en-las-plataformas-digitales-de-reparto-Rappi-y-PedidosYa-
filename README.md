@@ -56,7 +56,7 @@ Instala R y los paquetes desde la consola de R o RStudio.
 ```r
 install.packages(c(
   "readr", "dplyr", "tidyr", "ggplot2",
-  "tidygraph", "ggraph", "igraph", "cowplot"
+  "tidygraph", "ggraph", "igraph", "cowplot", "ggrepel"
 ))
 ```
 
@@ -96,7 +96,7 @@ El notebook instala las dependencias, ejecuta el script maestro y muestra las ma
 
 ## Informe final
 
-El informe de siete páginas se incorporará en `informe/informe_flacso_7pag.pdf`.
+El informe de ocho páginas se incorporará en `informe/informe_flacso_8pag.pdf` e incluirá las dos figuras de `outputs/`.
 
 ## Verificación de reproducibilidad
 
