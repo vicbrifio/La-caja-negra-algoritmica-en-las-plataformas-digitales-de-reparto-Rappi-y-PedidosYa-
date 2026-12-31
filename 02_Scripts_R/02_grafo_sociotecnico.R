@@ -43,17 +43,27 @@ aristas$nivel_evidencia <- ifelse(aristas$nivel_evidencia %in% names(niveles_leg
 
 # Posiciones centradas por capa; ggrepel separa las etiquetas en la exportación.
 pos <- nodos %>% group_by(capa) %>% mutate(x = row_number() - (n() + 1) / 2, y = -capa) %>% ungroup()
+# Puntos auxiliares sobre las aristas para que las etiquetas eviten las líneas.
+muestras <- bind_rows(lapply(seq_len(nrow(aristas)), function(i) {
+  a <- pos[match(aristas$from[i], pos$id), ]
+  b <- pos[match(aristas$to[i], pos$id), ]
+  t <- seq(0.04, 0.96, length.out = 35)
+  data.frame(x = a$x + t * (b$x - a$x), y = a$y + t * (b$y - a$y), etiqueta = "")
+}))
+etiquetas <- bind_rows(select(pos, x, y, etiqueta), muestras)
 red <- tidygraph::tbl_graph(nodes = nodos, edges = aristas, directed = TRUE)
 fig <- ggraph(red, layout = "manual", x = pos$x, y = pos$y) +
   geom_edge_link(aes(linetype = nivel_evidencia), colour = "grey55",
                  arrow = grid::arrow(length = grid::unit(2.2, "mm")),
                  end_cap = circle(4, "mm"), linewidth = 0.55, alpha = 0.7) +
   geom_node_point(aes(color = tipo), size = 5) +
-  geom_node_text(aes(label = etiqueta), repel = TRUE, direction = "both", size = 3,
-                 max.overlaps = Inf, max.iter = 5000, seed = 42,
-                 box.padding = 0.45, point.padding = 0.35,
-                 segment.color = "grey65", segment.alpha = 0.6,
-                 bg.color = "white", bg.r = 0.12) +
+  ggrepel::geom_text_repel(data = etiquetas, aes(x, y, label = etiqueta), inherit.aes = FALSE,
+                           direction = "both", size = 3, color = "#17212B",
+                           bg.color = "white", bg.r = 0.15,
+                           max.overlaps = Inf, max.iter = 10000, max.time = 5, seed = 42,
+                           box.padding = 0.35, point.padding = 0.08,
+                           point.size = c(rep(4, nrow(pos)), rep(0, nrow(muestras))),
+                           segment.color = "grey65", segment.alpha = 0.6) +
   ggraph::scale_edge_linetype_discrete(name = "Nivel de evidencia") +
   labs(title = "Grafo sociotécnico y jurídico", color = "Tipo de nodo",
        caption = "Grafo construido a partir de fuentes citadas; no representa logs internos ni prueba causal.") +
