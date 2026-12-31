@@ -13,4 +13,4 @@ Esta carpeta conserva los archivos de entrada del proyecto. Los CSV de impacto y
 
 Organización Internacional del Trabajo (2026). *Plataformas digitales de reparto y transporte. Condiciones laborales, percepciones y desafíos para la representación colectiva en Argentina* (gráfico 7 y nota 9, p. 24). Oficina Internacional del Trabajo. [Informe](https://doi.org/10.54394/00034520).
 
-Esta tabla es una adaptación realizada por la autora a partir de una publicación bajo licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). La OIT no realizó, revisó ni aprobó esta adaptación y no debe considerarse una versión oficial. La OIT declina toda responsabilidad por su contenido o exactitud.
+Esta tabla es una adaptación propia, realizada a partir de una publicación bajo licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). La OIT no realizó, revisó ni aprobó esta adaptación y no debe considerarse una versión oficial.
