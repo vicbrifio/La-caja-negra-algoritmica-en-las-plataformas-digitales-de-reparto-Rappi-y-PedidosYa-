@@ -100,7 +100,7 @@ El notebook instala las dependencias, ejecuta el script maestro y muestra las ma
 
 ## Informe final
 
-El informe de ocho páginas está disponible en `informe/informe_flacso_8pag.pdf` e incluye las dos figuras de `outputs/`.
+El informe está disponible en `informe/informe_flacso_8pag.pdf` e incluye las dos figuras de `outputs/`.
 
 ## Verificación de reproducibilidad
 
