@@ -4,7 +4,7 @@ suppressPackageStartupMessages({
 
 dir.create("outputs/tablas", showWarnings = FALSE, recursive = TRUE)
 
-archivo <- "data/comparacion_relato_vs_evidencia.csv"
+archivo <- "03_Tablas_Procesadas/comparacion_relato_vs_evidencia.csv"
 columnas_requeridas <- c(
   "dimension", "relato_corporativo_fuente", "relato_corporativo_dato",
   "estatus_relato", "evidencia_independiente_fuente",

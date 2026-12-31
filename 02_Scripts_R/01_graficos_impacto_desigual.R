@@ -7,7 +7,7 @@ suppressPackageStartupMessages({
 })
 
 dir.create("outputs", showWarnings = FALSE, recursive = TRUE)
-impacto <- readr::read_csv("data/impacto_desigual_plataformas.csv", show_col_types = FALSE)
+impacto <- readr::read_csv("03_Tablas_Procesadas/brechas_fairwork_disorlab.csv", show_col_types = FALSE)
 required <- c("pais", "plataforma", "fuente", "panel_grafico", "comparabilidad_pais",
               "puntaje_fairwork_10", "ingresos_bajo_minimo_pct", "costos_op_pct_bruto",
               "cobertura_arl_pct", "pobreza_monetaria_pct", "alcance_proxy")
@@ -48,6 +48,7 @@ p1 <- ggplot(panel_a, aes(puntaje_fairwork_10, etiqueta, fill = comparacion)) +
   scale_fill_manual(values = c("Otras plataformas" = "#B8C2CC", "Rappi (único cruce directo)" = "#007C91"),
                     labels = c("Otras plataformas", "Rappi")) +
   scale_shape_manual(name = NULL, values = c("Círculo hueco = cruce Rappi AR/CO" = 21)) +
+  guides(fill = guide_legend(order = 1), shape = guide_legend(order = 2)) +
   scale_x_continuous(limits = c(0, 10.8), breaks = 0:10) +
   labs(title = "Fairwork 2025", subtitle = " ", x = "Puntaje (0 a 10)", y = NULL, fill = NULL) +
   theme_minimal(base_size = 10) +

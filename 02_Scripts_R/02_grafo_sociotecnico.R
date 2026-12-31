@@ -8,8 +8,8 @@ suppressPackageStartupMessages({
 })
 
 dir.create("outputs", showWarnings = FALSE, recursive = TRUE)
-nodos <- readr::read_csv("data/grafo_nodos.csv", show_col_types = FALSE, trim_ws = FALSE)
-aristas <- readr::read_csv("data/grafo_aristas.csv", show_col_types = FALSE, trim_ws = FALSE)
+nodos <- readr::read_csv("01_Datos_Originales/grafo_nodos.csv", show_col_types = FALSE, trim_ws = FALSE)
+aristas <- readr::read_csv("01_Datos_Originales/grafo_aristas.csv", show_col_types = FALSE, trim_ws = FALSE)
 
 required_nodes <- c("id", "etiqueta", "tipo", "capa", "conjunto_bipartito")
 required_edges <- c("from", "to", "relacion", "nivel_evidencia", "fuente_respaldo")

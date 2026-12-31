@@ -1,0 +1,5 @@
+sector,medida,periodicidad,porcentaje_bajo_cbt,encuesta,publicacion,referencia
+reparto,ingreso_bruto,semanal,85.5,OIT Argentina 2025,2026,"Gráfico 7a, p. 24"
+transporte,ingreso_bruto,semanal,69.4,OIT Argentina 2025,2026,"Gráfico 7a, p. 24"
+reparto,ingreso_neto,mensual,93.8,OIT Argentina 2025,2026,"Gráfico 7b, p. 24"
+transporte,ingreso_neto,mensual,82.7,OIT Argentina 2025,2026,"Gráfico 7b, p. 24"
