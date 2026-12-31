@@ -5,9 +5,9 @@ Esta carpeta conserva los archivos de entrada del proyecto. Los CSV de impacto y
 ## Descripción de los archivos de entrada
 
 - `impacto_desigual_plataformas.csv` reúne puntajes Fairwork de Argentina y Colombia de 2025 e indicadores ocupacionales de DISORLAB a partir de la GEIH. Las filas de cada fuente conservan su alcance. Los valores faltantes (`NA`) indican datos ausentes.
-- `comparacion_relato_vs_evidencia.csv` registra afirmaciones de prensa atribuidas a PedidosYa y un contraste documental con OIT, DISORLAB y Fairwork. Sus cinco dimensiones tienen baja comparabilidad estadística.
+- `comparacion_relato_vs_evidencia.csv` registra afirmaciones de prensa atribuidas a PedidosYa y un contraste documental con OIT, DISORLAB y Fairwork. Sus 5 dimensiones tienen baja comparabilidad estadística.
 - `grafo_nodos.csv` y `grafo_aristas.csv` codifican 14 nodos y 15 relaciones con sus fuentes y niveles de evidencia. El grafo es una construcción analítica y no demuestra causalidad.
-- `argentina_oit_2026_indicadores.csv` es una extracción de cuatro porcentajes del gráfico 7 del informe de la OIT de 2026, basado en la encuesta Argentina 2025. Distingue ingresos brutos semanales y netos mensuales. La referencia de la Canasta Básica Total (CBT) corresponde a un hogar tipo de dos personas adultas y dos niñas o niños, con valores de junio de 2025 y una proyección de inflación para julio. No contiene microdatos.
+- `argentina_oit_2026_indicadores.csv` es una extracción de 4 porcentajes del gráfico #7 del informe de la OIT de 2026, basado en la encuesta Argentina 2025. Distingue ingresos brutos semanales y netos mensuales. La referencia de la Canasta Básica Total (CBT) corresponde a un hogar tipo de dos personas adultas y dos niñas o niños, con valores de junio de 2025 y una proyección de inflación para julio. No contiene microdatos.
 
 ## Fuente y atribución de la extracción OIT
 
