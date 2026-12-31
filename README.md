@@ -37,7 +37,7 @@ informe/               Espacio para el informe final
 
 - [Contraste entre relato y evidencia](03_Tablas_Procesadas/comparacion_relato_vs_evidencia.csv) contiene cinco dimensiones que comparan afirmaciones públicas de PedidosYa con evidencia independiente. La comunicación corporativa constituye una fuente documental y carece del carácter de auditoría interna.
 
-El grafo tiene **14 nodos y 15 aristas**. Sus relaciones y niveles de evidencia son una construcción del equipo y no demuestran causalidad. Los archivos del grafo permanecen separados de las tres matrices.
+El grafo tiene **14 nodos y 15 aristas**. Sus relaciones y niveles de evidencia son una construcción propia y no demuestran causalidad. Los archivos del grafo permanecen separados de las tres matrices.
 
 ## Fuentes y alcance metodológico
 
@@ -51,7 +51,7 @@ La comparación reconoce las diferencias entre períodos, unidades de análisis 
 
 ## Bitácora de ejecución
 
-Instala R y los paquetes desde la consola de R o RStudio.
+Instalá R y los paquetes desde la consola de R o RStudio.
 
 ```r
 install.packages(c(
@@ -60,13 +60,13 @@ install.packages(c(
 ))
 ```
 
-Desde la carpeta raíz del repositorio, ejecuta el script maestro en una terminal.
+Desde la carpeta raíz del repositorio, ejecutá el script maestro en una terminal.
 
 ```sh
 Rscript 02_Scripts_R/00_reproducir.R
 ```
 
-En la consola de R también puedes usar el siguiente comando.
+En la consola de R también podés usar el siguiente comando.
 
 ```r
 source("02_Scripts_R/00_reproducir.R")
@@ -82,7 +82,7 @@ El maestro ejecuta las siguientes etapas en orden.
 
 4. `04_resumen_contraste_relato.R` valida la comparabilidad y genera el CSV y la tabla Markdown en `outputs/tablas/`.
 
-Inspecciona ambos PNG antes de incorporarlos al informe.
+Inspeccioná ambos PNG antes de incorporarlos al informe.
 
 La figura Fairwork incluye plataformas de ambos países y destaca el cruce bilateral directo de Rappi. Un cero indica que no se acreditó evidencia suficiente para asignar puntos.
 
@@ -96,10 +96,10 @@ El notebook instala las dependencias, ejecuta el script maestro y muestra las ma
 
 ## Informe final
 
-El informe de ocho páginas se incorporará en `informe/informe_flacso_8pag.pdf` e incluirá las dos figuras de `outputs/`.
+El informe de ocho páginas está disponible en `informe/informe_flacso_8pag.pdf` e incluye las dos figuras de `outputs/`.
 
 ## Verificación de reproducibilidad
 
-La ejecución del script maestro en una carpeta limpia permitió reproducir las tres matrices y las dos figuras guardadas en el repositorio.
+La ejecución del script maestro en una carpeta limpia permite reproducir las tres matrices y las dos figuras guardadas en el repositorio.
 
 La guía de fuentes y los archivos de entrada permiten revisar la procedencia de los datos y las decisiones de organización del análisis.
