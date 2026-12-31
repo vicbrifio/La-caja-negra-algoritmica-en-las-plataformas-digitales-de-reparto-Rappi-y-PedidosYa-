@@ -98,9 +98,9 @@ La plantilla [verificacion_colab.ipynb](notebooks/verificacion_colab.ipynb) perm
 
 El notebook instala las dependencias, ejecuta el script maestro y muestra las matrices y figuras resultantes.
 
-## Informe final
+## Trabajo final
 
-El [informe final de Victoria Brites Fioroni](informe/informe_flacso_9pag.pdf) tiene nueve páginas e incluye las dos figuras de `outputs/`.
+Acá se encuentra disponible el [Trabajo Final](informe/informe_trabajo_final.pdf), e incluye las dos figuras de `outputs/`.
 
 ## Verificación de reproducibilidad
 
