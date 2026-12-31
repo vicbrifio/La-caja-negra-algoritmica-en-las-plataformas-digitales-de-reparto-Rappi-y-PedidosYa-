@@ -1,6 +1,6 @@
 # Guía de insumos
 
-Esta carpeta conserva los archivos de entrada del proyecto. Los CSV de impacto y contraste son compilaciones propias a partir de fuentes publicadas. No contienen microdatos ni registros internos de las plataformas. Los CSV del grafo describen una estructura construida por la autora.
+Esta carpeta conserva los archivos de entrada del proyecto. Los CSV de impacto y contraste son compilaciones propias a partir de fuentes publicadas. No contienen microdatos ni registros internos de las plataformas. Los CSV del grafo describen una estructura construida propia.
 
 ## Descripción de los archivos de entrada
 
