@@ -3,6 +3,8 @@
 Trabajo final del seminario *Ciencia de Datos aplicada a las Ciencias Sociales y a las Políticas Públicas*, FLACSO Argentina, CEIA, 2026.
 
 Docente Dr. Felipe Ruíz Bruzzone.
+Alumna: Victoria Brites Fioroni
+Diciembre2026
 
 ## Presentación
 
