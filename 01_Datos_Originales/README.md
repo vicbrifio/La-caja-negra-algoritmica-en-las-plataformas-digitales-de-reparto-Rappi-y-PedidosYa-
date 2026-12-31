@@ -13,6 +13,6 @@ Esta carpeta conserva los archivos de entrada del proyecto. Los CSV de impacto y
 
 OIT, *El trabajo en plataformas digitales de reparto y transporte en Argentina: Condiciones laborales, percepciones y desafíos para la representación colectiva*, Ginebra, Oficina Internacional del Trabajo, 2026, © OIT. Gráfico 7 y nota 9, p. 24. [Informe](https://doi.org/10.54394/00034520).
 
-La autora extrajo cuatro porcentajes del gráfico 7 y los organizó en una tabla CSV bajo la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+Extraje cuatro porcentajes del gráfico 7 y los organicé en una tabla CSV bajo la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-La presente publicación es una adaptación de una obra protegida por derechos de autor de la Organización Internacional del Trabajo (OIT). Esta adaptación no ha sido realizada, revisada ni aprobada por la OIT y no debe considerarse una adaptación oficial de la OIT. La OIT declina toda responsabilidad en cuanto a su contenido o exactitud. La responsabilidad incumbe exclusivamente al autor o autores de la adaptación.
+La presente publicación es una adaptación de una obra protegida por derechos de autor de la Organización Internacional del Trabajo (OIT). Esta adaptación no ha sido realizada, revisada ni aprobada por la OIT y no debe considerarse una adaptación oficial de la OIT. Es mi responsabilidad.
