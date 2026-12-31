@@ -1,4 +1,4 @@
-id,etiqueta,tipo,capa,conjunto_bipartito
+id,etiqueta,tipo,capa,grupo_analitico
 n1,Rappi / PedidosYa,actor,1,U
 n2,Repartidores (AMBA / COL),actor,1,U
 n3,Geolocalización y vehículo,variable_operativa,2,U
