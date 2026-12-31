@@ -11,7 +11,7 @@ dir.create("outputs", showWarnings = FALSE, recursive = TRUE)
 nodos <- readr::read_csv("01_Datos_Originales/grafo_nodos.csv", show_col_types = FALSE, trim_ws = FALSE)
 aristas <- readr::read_csv("01_Datos_Originales/grafo_aristas.csv", show_col_types = FALSE, trim_ws = FALSE)
 
-required_nodes <- c("id", "etiqueta", "tipo", "capa", "conjunto_bipartito")
+required_nodes <- c("id", "etiqueta", "tipo", "capa", "grupo_analitico")
 required_edges <- c("from", "to", "relacion", "nivel_evidencia", "fuente_respaldo")
 if (length(setdiff(required_nodes, names(nodos)))) stop("Faltan columnas en grafo_nodos.csv.")
 if (length(setdiff(required_edges, names(aristas)))) stop("Faltan columnas en grafo_aristas.csv.")
@@ -22,7 +22,7 @@ if (any(aristas$from != trimws(aristas$from)) || any(aristas$to != trimws(arista
 if (anyDuplicated(aristas[c("from", "to", "relacion")])) stop("Hay aristas duplicadas.")
 huerfanos <- setdiff(unique(c(aristas$from, aristas$to)), nodos$id)
 if (length(huerfanos)) stop("Extremos sin nodo correspondiente: ", paste(huerfanos, collapse = ", "))
-if (!all(nodos$conjunto_bipartito %in% c("U", "V"))) stop("conjunto_bipartito debe contener U/V.")
+if (!all(nodos$grupo_analitico %in% c("U", "V"))) stop("grupo_analitico debe contener U/V.")
 
 tipos_legibles <- c(
   actor = "Actor", variable_operativa = "Variable operativa",
